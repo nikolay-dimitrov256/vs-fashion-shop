@@ -1,3 +1,4 @@
+from django.core.validators import FileExtensionValidator
 from django.db import models
 from django.utils.translation import gettext_lazy as _
 from PIL import Image
@@ -5,7 +6,8 @@ from io import BytesIO
 from django.core.files.base import ContentFile
 
 from fashionShop.common.globals import SITE_DOMAIN
-from fashionShop.pictures.utils.cloudflare import image_file_upload_handler, review_image_upload_handler
+from fashionShop.pictures.utils.cloudflare import image_file_upload_handler, review_image_upload_handler, \
+    draft_image_file_upload_handler
 
 
 class Picture(models.Model):
@@ -97,3 +99,35 @@ class ReviewPicture(models.Model):
             self.image = ContentFile(buffer.read(), name=self.image.name)
 
         super().save(*args, **kwargs)
+
+
+class DraftPicture(models.Model):
+    image = models.ImageField(
+        upload_to=draft_image_file_upload_handler,
+        validators=[FileExtensionValidator(allowed_extensions=['jpg', 'jpeg', 'JPEG'])],
+    )
+
+    is_main = models.BooleanField(
+        default=False,
+    )
+
+    is_detail = models.BooleanField(
+        default=False,
+    )
+
+    description = models.TextField(
+        _('description'),
+        null=True,
+        blank=True,
+    )
+
+    created_at = models.DateTimeField(
+        auto_now_add=True
+    )
+
+    draft_item = models.ForeignKey(
+        verbose_name=_('item'),
+        to='items.DraftItem',
+        on_delete=models.CASCADE,
+        related_name='draft_pictures'
+    )

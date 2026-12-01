@@ -10,7 +10,7 @@ from fashionShop.items.models import Item, Category, SubCategory, Style, Size, S
     ItemCollection, DraftItem
 from fashionShop.items.tasks import load_items_from_bisoft
 from fashionShop.items.utils import parse_and_save_items, update_prices_and_stock, make_set_collection_action
-from fashionShop.pictures.admin import PictureInline
+from fashionShop.pictures.admin import PictureInline, DraftPictureInline
 
 
 class StockInline(admin.TabularInline):
@@ -261,6 +261,7 @@ class ItemCollectionAdmin(admin.ModelAdmin):
 class DraftItemAdmin(ExtraButtonsMixin, admin.ModelAdmin):
     change_form_template = 'admin/draft_item_change_form.html'
     list_display = ['item_number', 'name', 'is_published']
+    inlines = [DraftPictureInline]
 
     def save_model(self, request, obj, form, change):
         if '_save_and_publish' in request.POST:
