@@ -308,4 +308,4 @@ class DraftItemAdmin(ExtraButtonsMixin, admin.ModelAdmin):
         item.linked_items.add(*draft_item.linked_items.all())
         item.style.set(draft_item.style.all())
 
-        return Item
+        return item

@@ -72,6 +72,7 @@ INSTALLED_APPS = [
     'modeltranslation',
     'admin_extra_buttons',
     'rest_framework',
+    'rest_framework.authtoken',
     'storages',
     'axes',
 ] + PROJECT_APPS
