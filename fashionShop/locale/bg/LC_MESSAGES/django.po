@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 08:44+0200\n"
+"POT-Creation-Date: 2026-12-01 09:52+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -180,9 +180,10 @@ msgstr "коментар"
 
 #: fashionShop/common/models.py:118 fashionShop/items/models/categories.py:7
 #: fashionShop/items/models/categories.py:23
-#: fashionShop/items/models/colors.py:7 fashionShop/items/models/item.py:26
-#: fashionShop/items/models/pattern.py:7 fashionShop/items/models/style.py:7
-#: fashionShop/stores/models.py:11
+#: fashionShop/items/models/colors.py:7
+#: fashionShop/items/models/draft_item.py:14
+#: fashionShop/items/models/item.py:26 fashionShop/items/models/pattern.py:7
+#: fashionShop/items/models/style.py:7 fashionShop/stores/models.py:11
 msgid "name"
 msgstr "име"
 
@@ -206,6 +207,7 @@ msgstr ""
 
 #: fashionShop/items/models/categories.py:13
 #: fashionShop/items/models/categories.py:29
+#: fashionShop/items/models/draft_item.py:73
 #: fashionShop/items/models/item.py:91
 msgid "category"
 msgstr "категория"
@@ -215,6 +217,7 @@ msgid "categories"
 msgstr "категории"
 
 #: fashionShop/items/models/categories.py:36
+#: fashionShop/items/models/draft_item.py:82
 #: fashionShop/items/models/item.py:100
 msgid "subcategory"
 msgstr "подкатегория"
@@ -223,7 +226,9 @@ msgstr "подкатегория"
 msgid "subcategories"
 msgstr "подкатегории"
 
-#: fashionShop/items/models/colors.py:17 fashionShop/items/models/item.py:118
+#: fashionShop/items/models/colors.py:17
+#: fashionShop/items/models/draft_item.py:100
+#: fashionShop/items/models/item.py:118
 msgid "color group"
 msgstr "цветова група"
 
@@ -231,68 +236,82 @@ msgstr "цветова група"
 msgid "color groups"
 msgstr "цветови групи"
 
-#: fashionShop/items/models/item.py:21
+#: fashionShop/items/models/draft_item.py:9 fashionShop/items/models/item.py:21
 msgid "item number"
 msgstr "арт. номер"
 
+#: fashionShop/items/models/draft_item.py:20
 #: fashionShop/items/models/item.py:38 fashionShop/pictures/models.py:27
 msgid "description"
 msgstr "описание"
 
+#: fashionShop/items/models/draft_item.py:26
 #: fashionShop/items/models/item.py:44
 msgid "additional information"
 msgstr "допълнителна информация"
 
+#: fashionShop/items/models/draft_item.py:32
 #: fashionShop/items/models/item.py:50
 msgid "price"
 msgstr "цена"
 
+#: fashionShop/items/models/draft_item.py:39
 #: fashionShop/items/models/item.py:57
 msgid "discount price"
 msgstr "промо цена"
 
+#: fashionShop/items/models/draft_item.py:47
 #: fashionShop/items/models/item.py:65
 msgid "black percent"
 msgstr "черен процент"
 
+#: fashionShop/items/models/draft_item.py:56
 #: fashionShop/items/models/item.py:74
 msgid "content"
 msgstr "състав"
 
+#: fashionShop/items/models/draft_item.py:91
 #: fashionShop/items/models/item.py:109 fashionShop/items/models/pattern.py:13
 msgid "pattern"
 msgstr "кройка"
 
+#: fashionShop/items/models/draft_item.py:109
 #: fashionShop/items/models/item.py:127
 #: fashionShop/items/models/item_collection.py:18
 msgid "collection"
 msgstr "колекция"
+
+#: fashionShop/items/models/draft_item.py:118
+#: fashionShop/items/models/item.py:144
+msgid "linked items"
+msgstr "свързани продукти"
+
+#: fashionShop/items/models/draft_item.py:124
+#: fashionShop/items/models/item.py:151 fashionShop/items/models/style.py:12
+msgid "style"
+msgstr "стил"
+
+#: fashionShop/items/models/draft_item.py:131
+msgid "published"
+msgstr "публикуван"
 
 #: fashionShop/items/models/item.py:136 fashionShop/items/models/size.py:17
 #: templates/items/category.html:114
 msgid "sizes"
 msgstr "размери"
 
-#: fashionShop/items/models/item.py:144
-msgid "linked items"
-msgstr "свързани продукти"
-
-#: fashionShop/items/models/item.py:151 fashionShop/items/models/style.py:12
-msgid "style"
-msgstr "стил"
-
-#: fashionShop/items/models/item.py:163
+#: fashionShop/items/models/item.py:164
 #: fashionShop/items/models/online_items.py:12
 #: fashionShop/items/models/online_items.py:48
 #: fashionShop/pictures/models.py:37
 msgid "item"
 msgstr "продукт"
 
-#: fashionShop/items/models/item.py:164
+#: fashionShop/items/models/item.py:165
 msgid "items"
 msgstr "продукти"
 
-#: fashionShop/items/models/item.py:283 fashionShop/items/models/item.py:284
+#: fashionShop/items/models/item.py:284 fashionShop/items/models/item.py:285
 msgid "stock"
 msgstr "наличност"
 

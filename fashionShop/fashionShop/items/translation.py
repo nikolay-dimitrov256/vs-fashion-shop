@@ -1,6 +1,6 @@
 from modeltranslation.translator import register, TranslationOptions
 
-from fashionShop.items.models import Item, Category, SubCategory, ColorGroup
+from fashionShop.items.models import Item, Category, SubCategory, ColorGroup, DraftItem
 
 
 @register(Item)
@@ -21,3 +21,7 @@ class SubCategoryTranslationOptions(TranslationOptions):
 @register(ColorGroup)
 class ColorGroupTranslationOptions(TranslationOptions):
     fields = ['name']
+
+@register(DraftItem)
+class DraftItemTranslationOptions(TranslationOptions):
+    fields = ['name', 'description', 'content', 'additional_info']
