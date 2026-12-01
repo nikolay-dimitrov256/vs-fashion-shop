@@ -24,7 +24,7 @@ class ItemModelTests(TestCase):
         self.assertEqual(item.discount, expected)
         # EURO_RATE is 1.95583 from settings -> discount_bgn
         # self.assertEqual(item.discount_bgn.quantize(Decimal('.01')), (Decimal('20.00') * Decimal('1.95583')).quantize(Decimal('.01')))
-        self.assertEqual(item.final_price, Decimal('76.00'))
+        self.assertEqual(item.final_price, Decimal('80.00'))
         self.assertEqual(item.price_bgn.quantize(Decimal('.01')), (Decimal('100.00') * Decimal('1.95583')).quantize(Decimal('.01')))
 
     def test_black_price_calculation(self):

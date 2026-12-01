@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-03 16:13+0200\n"
+"POT-Creation-Date: 2026-12-01 08:44+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -402,7 +402,7 @@ msgid "Review"
 msgstr "Отзив"
 
 #: fashionShop/reviews/models.py:52 templates/items/single.html:132
-#: templates/items/single.html:488 templates/items/single.html:557
+#: templates/items/single.html:440 templates/items/single.html:509
 msgid "Reviews"
 msgstr "Отзиви"
 
@@ -890,8 +890,8 @@ msgid "Discounts up to"
 msgstr "Отстъпки до"
 
 #: templates/common/home.html:29
-msgid "Check out our biggest discounts"
-msgstr "Разгледай нашите оферти"
+msgid "Check out our new arrivals"
+msgstr "Разгледай новите ни предложения"
 
 #: templates/common/home.html:30
 msgid "shop now"
@@ -1092,40 +1092,40 @@ msgstr "Обиколка Ханш"
 msgid "add to cart"
 msgstr "добави в количка"
 
-#: templates/items/single.html:436
-msgid "This model in other colors:"
-msgstr "Други цветове от този модел:"
-
-#: templates/items/single.html:486 templates/items/single.html:502
+#: templates/items/single.html:438 templates/items/single.html:454
 msgid "Details"
 msgstr "Детайли"
 
-#: templates/items/single.html:487 templates/items/single.html:535
+#: templates/items/single.html:439 templates/items/single.html:487
 msgid "Additional Information"
 msgstr "Допълнителна информация"
 
-#: templates/items/single.html:605
+#: templates/items/single.html:557
 msgid ""
 "There are no reviews for this product yet, but you can write the first one."
 msgstr "Все още няма отзиви за този продукт, но можете да напишете първия."
 
-#: templates/items/single.html:628
+#: templates/items/single.html:580
 msgid "Your Rating:"
 msgstr "Вашата оценка:"
 
-#: templates/items/single.html:638
+#: templates/items/single.html:590
 msgid "Add Review"
 msgstr "Напишете отзив"
 
-#: templates/items/single.html:646
+#: templates/items/single.html:598
 msgid "Upload photos"
 msgstr "Качете снимки"
 
-#: templates/items/single.html:656
+#: templates/items/single.html:608
 msgid "submit"
 msgstr "изпрати"
 
-#: templates/items/single.html:677
+#: templates/items/single.html:629
+msgid "This model in other colors:"
+msgstr "Други цветове от този модел:"
+
+#: templates/items/single.html:655
 msgid "Complete your vision:"
 msgstr "Подходящи съчетания:"
 
