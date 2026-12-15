@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 08:44+0200\n"
+"POT-Creation-Date: 2026-12-15 19:56+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -777,13 +777,13 @@ msgstr "Вход"
 #: templates/items/coats.html:16 templates/items/dresses.html:16
 #: templates/items/elegant.html:15 templates/items/fall-winter.html:15
 #: templates/items/jackets.html:16 templates/items/max-size.html:15
-#: templates/items/new.html:16 templates/items/office.html:15
-#: templates/items/official.html:15 templates/items/pants.html:16
-#: templates/items/search.html:15 templates/items/sets.html:16
-#: templates/items/shirts.html:16 templates/items/skirts.html:16
-#: templates/items/spring-summer.html:15 templates/items/suits.html:16
-#: templates/items/tank-tops.html:19 templates/items/tunics.html:16
-#: templates/items/vests.html:16
+#: templates/items/new.html:16 templates/items/offers.html:11
+#: templates/items/office.html:15 templates/items/official.html:15
+#: templates/items/pants.html:16 templates/items/search.html:15
+#: templates/items/sets.html:16 templates/items/shirts.html:16
+#: templates/items/skirts.html:16 templates/items/spring-summer.html:15
+#: templates/items/suits.html:16 templates/items/tank-tops.html:19
+#: templates/items/tunics.html:16 templates/items/vests.html:16
 msgid "home"
 msgstr "начало"
 
@@ -923,13 +923,14 @@ msgstr "Най-продавани"
 #: templates/items/coats.html:17 templates/items/dresses.html:17
 #: templates/items/elegant.html:16 templates/items/fall-winter.html:16
 #: templates/items/jackets.html:17 templates/items/max-size.html:16
-#: templates/items/new.html:17 templates/items/office.html:16
-#: templates/items/official.html:16 templates/items/pants.html:17
-#: templates/items/search.html:16 templates/items/sets.html:17
-#: templates/items/shirts.html:17 templates/items/single.html:48
-#: templates/items/skirts.html:17 templates/items/spring-summer.html:16
-#: templates/items/suits.html:17 templates/items/tank-tops.html:20
-#: templates/items/tunics.html:17 templates/items/vests.html:17
+#: templates/items/new.html:17 templates/items/offers.html:12
+#: templates/items/office.html:16 templates/items/official.html:16
+#: templates/items/pants.html:17 templates/items/search.html:16
+#: templates/items/sets.html:17 templates/items/shirts.html:17
+#: templates/items/single.html:48 templates/items/skirts.html:17
+#: templates/items/spring-summer.html:16 templates/items/suits.html:17
+#: templates/items/tank-tops.html:20 templates/items/tunics.html:17
+#: templates/items/vests.html:17
 msgid "clothes"
 msgstr "дрехи"
 
@@ -1012,6 +1013,14 @@ msgstr "Дамски якета"
 #: templates/items/max-size.html:21
 msgid "Women's Clothes Plus Size"
 msgstr "Дамски дрехи големи размери"
+
+#: templates/items/offers.html:13
+msgid "offers"
+msgstr "оферти"
+
+#: templates/items/offers.html:17
+msgid "Offers Vili Style"
+msgstr "Оферти Вили Стил"
 
 #: templates/items/office.html:17
 msgid "Office clothes"
@@ -1269,9 +1278,6 @@ msgstr "Ще се свържем с Вас при първа възможнос�
 
 #~ msgid "Women's coats Vili Style"
 #~ msgstr "Дамски манта Вили Стил"
-
-#~ msgid "Dresses Vili Style"
-#~ msgstr "Рокли Вили Стил"
 
 #~ msgid "Women's shirts Vili Style"
 #~ msgstr "Дамски ризи Вили Стил"

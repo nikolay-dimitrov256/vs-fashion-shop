@@ -681,3 +681,24 @@ class BlackFridayListView(ItemsListView):
     @property
     def meta_description(self):
         return 'Вижте нашите оферти за Черен петък. За запитвания и поръчки - 0886531811'
+
+
+class OffersListView(ItemsListView):
+    template_name = 'items/offers.html'
+    view_name = 'offers'
+    endpoint = reverse_lazy('api-offers')
+
+    def get_queryset(self):
+        items = super().get_queryset()
+
+        items = items.offers()
+
+        return items
+
+    @property
+    def meta_title(self):
+        return 'Оферти | Вили Стил'
+
+    @property
+    def meta_description(self):
+        return 'Вижте нашите изгодни оферти за тоалет. За запитвания и поръчки - 0886531811'
