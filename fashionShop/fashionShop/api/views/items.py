@@ -86,3 +86,12 @@ class BlackFridayListView(ItemsListView):
         items = items.black_friday()
 
         return items
+
+
+class OffersListView(ItemsListView):
+    def get_queryset(self):
+        items = super().get_queryset()
+
+        items = items.offers()
+
+        return items

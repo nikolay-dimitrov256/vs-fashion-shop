@@ -28,6 +28,7 @@ urlpatterns = [
     path('fall-winter/', views.FallWinterListView.as_view(), name='fall-winter'),
     path('spring-summer/', views.SpringSummerListView.as_view(), name='spring-summer'),
     path('black-friday', views.BlackFridayListView.as_view(), name='black-friday'),
+    path('offers/', views.OffersListView.as_view(), name='offers'),
     path('<slug:slug>/', include([
         path('', views.ItemDetailView.as_view(), name='item-details'),
     ]))

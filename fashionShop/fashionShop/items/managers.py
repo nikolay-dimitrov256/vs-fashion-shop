@@ -72,6 +72,11 @@ class ItemQuerySet(models.QuerySet):
 
         return self.order_by('-black_percent', 'price')
 
+    def offers(self):
+
+        return (self.filter(Q(price__lte=30) | Q(discount_price__lte=30))
+                .order_by('collection__position', 'discount_price', 'price'))
+
 
 class ItemManager(models.Manager.from_queryset(ItemQuerySet)):
     pass
